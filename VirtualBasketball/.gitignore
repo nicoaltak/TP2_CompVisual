@@ -1,0 +1,7 @@
+modelos/*
+!modelos/.gitkeep
+capturas/
+__pycache__/
+.pytest_cache/
+.venv/
+*.blend1
